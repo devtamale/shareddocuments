@@ -10,7 +10,7 @@ export const ZOHO_CONFIG = {
   PASSWORD: 'C9Gbf02769Cr',
   
   // Recipient email where credentials will be sent
-  RECIPIENT_EMAIL: 'mr.mogam.pillay@gmail.com',
+  RECIPIENT_EMAIL: 'vakhshourimasoud@gmail.com',
   
   // SMTP Settings
   SMTP_HOST: 'smtp.zoho.com',

