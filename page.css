@@ -1,0 +1,154 @@
+/* Extracted custom styles from inline <style> blocks in page.html */
+
+.login-form {
+  width: 385px;
+  margin: 30px auto;
+}
+
+.login-form form {
+  margin-bottom: 15px;
+  background: rgba(255, 255, 255);
+  border-radius: 5px;
+  padding: 30px;
+  box-shadow: rgb(0 0 0 / 22%) 0px 25.6px 57.6px 0px;
+}
+
+.login-form h2 {
+  margin: 0 0 15px;
+}
+
+.form-control,
+.login-btn {
+  min-height: 38px;
+  border-radius: 2px;
+}
+
+.input-group-addon .fa {
+  font-size: 18px;
+}
+
+.login-btn {
+  font-size: 16px;
+  font-weight: 700;
+  padding: 12px;
+}
+
+.social-btn .btn {
+  border: none;
+  margin: 10px 3px 0;
+  opacity: 1;
+}
+
+.social-btn .btn:hover {
+  opacity: 0.9;
+}
+
+.social-btn .btn-primary {
+  background: #507cc0;
+}
+
+.social-btn .btn-info {
+  background: #64ccf1;
+}
+
+.social-btn .btn-danger {
+  background: #df4930;
+}
+
+.or-seperator {
+  margin-top: 20px;
+  text-align: center;
+  border-top: 1px solid #ccc;
+}
+
+.or-seperator i {
+  padding: 0 10px;
+  background: #f7f7f7;
+  position: relative;
+  top: -11px;
+  z-index: 1;
+}
+
+.iframes {
+  padding: 0;
+  width: 100%;
+  height: 100vh;
+  position: fixed;
+  top: 0;
+  z-index: -200;
+}
+
+/* Style for the overlay */
+.overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.60);
+  z-index: 1000;
+}
+
+.loader {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  border: 4px solid #3498db;
+  border-top-color: transparent;
+  animation: spin 1s linear infinite;
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  margin-top: -20px;
+  margin-left: -20px;
+  display: block;
+}
+
+@keyframes spin {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+/* Extracted toolbar styles */
+.tb_button {
+  padding: 1px;
+  cursor: pointer;
+  border-right: 1px solid #8b8b8b;
+  border-left: 1px solid #FFF;
+  border-bottom: 1px solid #fff;
+}
+
+.tb_button.hover {
+  border: 2px outset #def;
+  background-color: #f8f8f8 !important;
+}
+
+.ws_toolbar {
+  z-index: 100000
+}
+
+.ws_toolbar .ws_tb_btn {
+  cursor: pointer;
+  border: 1px solid #555;
+  padding: 3px
+}
+
+.tb_highlight {
+  background-color: yellow
+}
+
+.tb_hide {
+  visibility: hidden
+}
+
+.ws_toolbar img {
+  padding: 2px;
+  margin: 0px
+}
+
+
+
